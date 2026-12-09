@@ -1,0 +1,97 @@
+[
+  {
+    "file": "chapters/00.md",
+    "title": "Start here · Specify the behavior before the implementation",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · A Little Simple Math",
+    "part": "I · Getting started"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Specifying a Simple Clock",
+    "part": "I · Getting started"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · An Asynchronous Interface",
+    "part": "I · Getting started"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · A FIFO",
+    "part": "I · Getting started"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · A Caching Memory",
+    "part": "I · Getting started"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Some More Math",
+    "part": "I · Getting started"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Writing a Specification: Some Advice",
+    "part": "I · Getting started"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Liveness and Fairness",
+    "part": "II · Advanced specifications"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Real Time",
+    "part": "II · Advanced specifications"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Composing Specifications",
+    "part": "II · Advanced specifications"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Advanced Examples",
+    "part": "II · Advanced specifications"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · The Syntactic Analyzer",
+    "part": "III · Tools"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · The TLATEX Typesetter",
+    "part": "III · Tools"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · The TLC Model Checker",
+    "part": "III · Tools"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · The Syntax of TLA+",
+    "part": "IV · TLA+ language"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · The Operators of TLA+",
+    "part": "IV · TLA+ language"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · The Meaning of a Module",
+    "part": "IV · TLA+ language"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · The Standard Modules",
+    "part": "IV · TLA+ language"
+  }
+]
